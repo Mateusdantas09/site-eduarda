@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eduarda</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Sacramento&display=swap" rel="stylesheet">
+
+
+
+    <style>
+
+        :root {
+
+            --primary-color: #f13191; /* ROSA CLARO (Originalmente #000e4e, mudei para dbdbdb para evitar conflito de cores) */
+
+            --secondary-color: #ffffff; /* BRANCO */
+
+            --text-color: #0c0c0c; /* PRETO ESCURO */
+
+            --light-bg: #000264; /* AZUL ESCURO */
+
+        }
+
+
+
+        body {
+
+            font-family: 'Playfair Display', serif;
+
+            color: var(--text-color); /* BASE DO TEXTO PRETO */
+
+            margin: 0;
+
+            padding: 0;
+
+            line-height: 1.6;
+
+            background-color: #ffffff;
+
+        }
+
+        /* ... O restante do seu CSS é o mesmo ... */
+
+
+
+        .container {
+
+            max-width: 1000px;
+
+            margin: 0 auto;
+
+            padding: 20px;
+
+        }
+
+
+
+        /* CABEÇALHO */
+
+        .main-header {
+
+            background-color: var(--primary-color);
+
+            color: rgb(33, 0, 122);
+
+            padding: 20px 0;
+
+            text-align: center;
+
+        }
+
+
+
+        .main-header h1 {
+
+            font-family: 'Sacramento', cursive;
+
+            font-size: 3em;
+
+            margin: 0;
+
+        }
+
+
+
+        .main-nav ul {
+
+            list-style: none;
+
+            padding: 0;
+
+            margin: 10px 0 0;
+
+            display: flex;
+
+            justify-content: center;
+
+        }
+
+
+
+        .main-nav ul li a {
+
+            color: white;
+
+            text-decoration: none;
+
+            padding: 0 15px;
+
+            font-weight: 700;
+
+            transition: color 0.3s;
+
+        }
+
+
+
+        .main-nav ul li a:hover {
+
+            color: var(--secondary-color);
+
+        }
+
+
+
+        /* SEÇÃO HERO (INÍCIO) */
+
+        .hero-section {
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            background-color: var(--secondary-color);
+
+        }
+
+
+
+        .eduarda-photo, .couple-photo {
+
+            max-width: 100%;
+
+            height: auto;
+
+            border-radius: 10px;
+
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+            margin-bottom: 20px;
+
+        }
+
+       
+
+        .eduarda-photo {
+
+            max-width: 300px; /* Tamanho ajustável */
+
+            border: 5px solid var(--primary-color);
+
+        }
+
+
+
+        .hero-message {
+
+            font-size: 1.5em;
+
+            font-style: italic;
+
+            color: var(--primary-color);
+
+        }
+
+
+
+        /* SEÇÕES DE CONTEÚDO */
+
+        .content-section {
+
+            padding: 40px 0;
+
+            text-align: center;
+
+        }
+
+       
+
+        .light-bg {
+
+            background-color: var(--light-bg);
+
+        }
+
+
+
+       
+
+
+
+        /* 1. Garante que os títulos nas seções azuis (light-bg) fiquem BRANCOS */
+
+        .light-bg h2 {
+
+            color: var(--secondary-color) !important;
+
+        }
+
+
+
+        /* 2. Garante que os parágrafos nas seções azuis (light-bg) fiquem BRANCOS */
+
+        .light-bg p {
+
+            color: var(--secondary-color);
+
+        }
+
+       
+
+        /* 3. Garante que os títulos nas SEÇÕES BRANCAS fiquem PRETOS */
+
+        .content-section:not(.light-bg) h2 {
+
+             color: var(--text-color);
+
+        }
+
+        /* FIM DA CORREÇÃO */
+
+
+
+        .content-section h2 {
+
+            font-size: 2em;
+
+            /* Esta regra original é agora menos prioritária */
+
+            color: var(--primary-color);
+
+            margin-bottom: 30px;
+
+        }
+
+
+
+        ol {
+
+            text-align: left;
+
+            display: inline-block;
+
+            list-style-position: inside;
+
+        }
+
+       
+
+        ol li {
+
+            margin-bottom: 10px;
+
+            font-size: 1.1em;
+
+        }
+
+
+
+        .video-container {
+
+            position: relative;
+
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+
+            height: 0;
+
+            overflow: hidden;
+
+            max-width: 100%;
+
+            margin: 20px auto;
+
+        }
+
+       
+
+        .video-container iframe {
+
+            position: absolute;
+
+            top: 0;
+
+            left: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            border-radius: 10px;
+
+        }
+
+       
+
+        .couple-photo {
+
+            max-width: 500px;
+
+            border: 3px solid var(--primary-color);
+
+            margin: 20px auto;
+
+        }
+
+
+
+        /* RODAPÉ */
+
+        .main-footer {
+
+            background-color: var(--primary-color);
+
+            color: white;
+
+            text-align: center;
+
+            padding: 10px 0;
+
+            font-size: 0.9em;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <h1>Meu Amor Eduarda</h1>
+
+        <nav class="main-nav">
+
+            <ul>
+
+                <li><a href="#home">Início</a></li>
+
+                <li><a href="#motivos">Meus Motivos</a></li>
+
+                <li><a href="#musica">Nossa Música</a></li>
+
+                <li><a href="#futuro">Nosso Futuro ?</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+        <section id="home" class="hero-section">
+
+            <div class="hero-content">
+
+                <img src="eduarda01.png" alt="Minha Vida" class="eduarda-photo">
+                
+                <img src="eduarda03.png" alt="Minha Vida" class="eduarda-photo">
+
+                <h2 class="hero-message">"Para a pessoa que mudou minha forma de pensar."</h2>
+                <h2 class="hero-message">"Para a pessoa que mudou o final do meu 2025."</h2>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="motivos" class="content-section">
+
+            <div class="container">
+
+                <h2> Motivos Pelos Quais Eu amo Adimirar você.</h2>
+
+                <ol>
+
+                    <li>Seu sorriso me faz pensar como eu sou sortudo por estar com você.</li>
+
+                    <li>Sua inteligência em tudo que faz. sim você é inteligente</li>
+
+                    <li>Sua bondade e empatia com todos ao redor. isso eu acho incrivel</li>
+
+                    <li>O jeito como você me faz rir, mesmo longe.</li>
+
+                    <li>Sua determinação em alcançar seus objetivos.</li>
+
+                    <li>A forma como você ama as coisas simples.</li>
+
+                    <li>Sua paixão e entusiasmo pelo dia de quinta-feira.</li>
+
+                    <li>Cada pequeno audio ou video seu eu fico mais apaixonado. ce ta doido é ?</li>
+
+                    <li>a paz que sinto quando estou com você. loucura né mesmo longe parece que sempre pertencemos um ao outro</li>
+
+                    <li>Porque com você, eu consigo me dispor a ser uma pessoa melhor.</li>
+
+                    <li>eu amo o fato de você amar sertanejo.</li>
+
+                    <li> Eu,você,aurora,levi,ethan. muito doido a gente querer o mesmo nome né</li>
+                    
+                    <li> Eu amo seus pequenos dentes.</li>
+
+                    <li>obrigado.</li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="musica" class="content-section light-bg">
+
+            <div class="container">
+
+                <h2>Nossa Música ?</h2>
+
+                <p>Aquela música que eu vou te dedicar sempre...</p>
+
+               
+
+                <video autoplay loop muted controls width="100%" style="max-width: 560px; height: auto; margin: 20px auto; display: block; border-radius: 10px;">
+
+                  <source src="musica.mp4" type="video/mp4">
+
+
+                </video>
+
+                </div>
+
+        </section>
+
+
+
+        <section id="futuro" class="content-section">
+
+            <div class="container">
+
+                <h2>Nosso Futuro</h2>
+
+                <img src="eduarda02.jpeg" alt="Foto de vocês juntos" class="couple-photo">
+
+                <p>Eduarda, cada dia ao seu lado é um presente, e mal posso esperar para ver você e construir um futuro incrível com você. Com você, cada sonho se torna mais possível. Que venham mais risadas, videos,áudios. e um amor muito leve né. Amo te Adimirar!</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="main-footer">
+
+        <p>&copy; <span id="currentYear"></span> Feito com amor e loucuras viu para a minha Eduarda.</p>
+
+    </footer>
+
+
+
+    <script>
+
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    </script>
+
+</body>
+
+</html>
